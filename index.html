@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gửi đến em - người anh yêu thương nhất">
+    <title>💕 Gửi Đến Em - Người Anh Yêu 💕</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Quicksand:wght@300;400;500;600;700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- Fireflies -->
+    <div class="fireflies" id="fireflies"></div>
+
+    <!-- Music Toggle -->
+    <button class="music-toggle" id="musicToggle" title="Bật/Tắt nhạc">
+        <span class="music-icon">🎵</span>
+    </button>
+
+    <!-- Hidden YouTube Player -->
+    <div id="youtube-player"
+        style="position: absolute; width: 1px; height: 1px; top: -9999px; left: -9999px; opacity: 0; pointer-events: none;">
+    </div>
+
+    <!-- Navigation Dots -->
+    <nav class="nav-dots">
+        <a href="#hero" class="dot active" data-section="hero"></a>
+        <a href="#letter" class="dot" data-section="letter"></a>
+        <a href="#reasons" class="dot" data-section="reasons"></a>
+        <a href="#timeline" class="dot" data-section="timeline"></a>
+        <a href="#gallery" class="dot" data-section="gallery"></a>
+        <a href="#promise" class="dot" data-section="promise"></a>
+    </nav>
+
+    <!-- ===== SECTION 1: HERO ===== -->
+    <section id="hero" class="section hero-section">
+        <div class="hero-bg-art">
+            <svg class="hero-svg" viewBox="0 0 1440 900" preserveAspectRatio="none">
+                <defs>
+                    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" style="stop-color:#ff6b9d;stop-opacity:0.3" />
+                        <stop offset="100%" style="stop-color:#ff6b9d;stop-opacity:0" />
+                    </radialGradient>
+                    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" style="stop-color:#c44dff;stop-opacity:0.2" />
+                        <stop offset="100%" style="stop-color:#c44dff;stop-opacity:0" />
+                    </radialGradient>
+                </defs>
+                <circle cx="300" cy="400" r="300" fill="url(#glow1)" class="float-slow" />
+                <circle cx="1100" cy="300" r="250" fill="url(#glow2)" class="float-slow-reverse" />
+                <circle cx="700" cy="600" r="200" fill="url(#glow1)" class="float-medium" />
+            </svg>
+        </div>
+
+        <div class="hero-content reveal">
+            <div class="hero-heart-container">
+                <svg class="hero-heart" viewBox="0 0 512 512" width="120" height="120">
+                    <defs>
+                        <linearGradient id="heartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#ff6b9d" />
+                            <stop offset="50%" style="stop-color:#ee5a89" />
+                            <stop offset="100%" style="stop-color:#ff3d7f" />
+                        </linearGradient>
+                        <filter id="heartGlow">
+                            <feGaussianBlur stdDeviation="8" result="coloredBlur" />
+                            <feMerge>
+                                <feMergeNode in="coloredBlur" />
+                                <feMergeNode in="SourceGraphic" />
+                            </feMerge>
+                        </filter>
+                    </defs>
+                    <path
+                        d="M462.3 62.6C407.5 15.9 326 24.3 275.7 76.2L256 96.5l-19.7-20.3C186.1 24.3 104.5 15.9 49.7 62.6c-62.8 53.6-66.1 149.8-9.9 207.9l193.5 199.8c12.5 12.9 32.8 12.9 45.3 0l193.5-199.8c56.3-58.1 53-154.3-9.8-207.9z"
+                        fill="url(#heartGrad)" filter="url(#heartGlow)" />
+                </svg>
+                <div class="heart-pulse"></div>
+                <div class="heart-pulse delay-1"></div>
+                <div class="heart-pulse delay-2"></div>
+            </div>
+            <p class="hero-subtitle typewriter">Gửi đến người anh yêu thương nhất...</p>
+            <h1 class="hero-title">
+                <span class="name-highlight">Huyền Trang</span>
+            </h1>
+            <p class="hero-tagline">Em là điều tuyệt vời nhất đã đến trong cuộc đời anh</p>
+            <div class="scroll-indicator">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+                <p class="scroll-text">Cuộn xuống để đọc tiếp...</p>
+            </div>
+        </div>
+
+        <!-- Petals falling -->
+        <div class="petals-container" id="petalsContainer"></div>
+    </section>
+
+    <!-- ===== SECTION 2: LOVE LETTER ===== -->
+    <section id="letter" class="section letter-section">
+        <div class="letter-container reveal">
+            <div class="letter-envelope">
+                <div class="envelope-flap"></div>
+                <div class="letter-paper">
+                    <div class="letter-header">
+                        <span class="letter-date">Ngày 28 tháng 4, 2026</span>
+                        <div class="letter-divider">
+                            <span>✿</span>
+                            <div class="divider-line"></div>
+                            <span>✿</span>
+                        </div>
+                    </div>
+                    <div class="letter-body">
+                        <p class="letter-greeting">Huyền Trang à,</p>
+                        <p>Anh chưa từng gặp em, anh chưa từng tiếp xúc với em nhưng đêm qua em đã làm anh say nắng rồi,
+                            anh không biết phải làm sao nữa</p>
+                        <p>Dù chỉ vô tình nhìn thấy em qua màn hình, nhưng những hình ảnh của em <span
+                                class="highlight-word">làm cho anh thương nhớ</span> đến nao lòng.
+                        </p>
+                        <p>Từ tối hôm qua đến giờ, hình bóng em cứ quẩn quanh trong tâm trí anh. Nụ cười của em là <span
+                                class="highlight-word">điều đẹp đẽ nhất</span> mà anh từng thấy. Những dòng tin nhắn của
+                            em là <span class="highlight-word">điều anh luôn mong chờ</span> nhất lúc này.
+                        </p>
+                        <p>Anh viết những dòng này bằng tất cả trái tim mình, để em biết rằng: <strong
+                                class="highlight-word">Anh yêu em rất
+                                nhiều.</strong></p>
+                        <p class="letter-signature">
+                            Mãi yêu em,<br>
+                            <span class="signature"> Hồ Văn Duy ❤️</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 3: REASONS I LOVE YOU ===== -->
+    <section id="reasons" class="section reasons-section">
+        <div class="section-header reveal">
+            <h2 class="section-title">Những Điều Anh Muốn Nói</h2>
+            <p class="section-subtitle">Dù chỉ mới biết em, nhưng anh đã bị thu hút bởi...</p>
+        </div>
+        <div class="reasons-grid">
+            <div class="reason-card reveal" style="--delay: 0.1s">
+                <div class="reason-icon">🥰</div>
+                <h3>Tối</h3>
+                <p>Anh chả biết viết cái gì ngay bây giờ, tay thì cứ viết mà đầu chả suy nghĩ được gì ngay lúc này hết.
+                    Anh sợ em đọc xong lại cười anh thôi
+                </p>
+            </div>
+            <div class="reason-card reveal" style="--delay: 0.2s">
+                <div class="reason-icon">💘</div>
+                <h3>Qua</h3>
+                <p>Anh rất thật lòng với em, quan tâm em nhưng chắc có lẽ em chưa từng biết anh là ai, chưa tiếp xúc với
+                    anh nên hơi thô một tí điều đó cũng không gì là lạ cả.
+                </p>
+            </div>
+            <div class="reason-card reveal" style="--delay: 0.3s">
+                <div class="reason-icon">💌</div>
+                <h3>Anh</h3>
+                <p>Những dòng tin nhắn của em dịu dàng và thú vị, khiến anh cứ mong chờ điện thoại rung lên mãi.
+                </p>
+            </div>
+            <div class="reason-card reveal" style="--delay: 0.4s">
+                <div class="reason-icon">✨</div>
+                <h3>Không</h3>
+                <p>Mọi thứ thuộc về em, từ ánh mắt đến thần thái, đều tỏa ra một sức hút khiến anh không thể rời mắt.
+                </p>
+            </div>
+            <div class="reason-card reveal" style="--delay: 0.5s">
+                <div class="reason-icon">🧸</div>
+                <h3>Ngủ</h3>
+                <p>Dù chỉ là những dòng tin nhắn qua màn hình, em lại mang đến cho anh một cảm giác vui vẻ và bình yên
+                    đến lạ.</p>
+            </div>
+            <div class="reason-card reveal" style="--delay: 0.6s">
+                <div class="reason-icon">💝</div>
+                <h3>Được</h3>
+                <p>Anh không cần lý do nào phức tạp, chỉ đơn giản vì em là Huyền Trang - người đã làm trái tim anh rung
+                    động.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 4: OUR MOMENTS ===== -->
+    <section id="timeline" class="section timeline-section">
+        <div class="section-header reveal">
+            <h2 class="section-title">Hành Trình Chạm Đến Trái Tim</h2>
+            <p class="section-subtitle">Từ khoảnh khắc vô tình lướt qua đến lúc anh thấy rằng</p>
+        </div>
+        <div class="timeline">
+            <div class="timeline-line"></div>
+            <div class="timeline-item left reveal">
+                <div class="timeline-dot">💝</div>
+                <div class="timeline-content">
+                    <div class="timeline-emoji">💓</div>
+                    <h3>Tối Hôm Qua</h3>
+                    <p>Lần đầu tiên nhìn thấy em trên mạng xã hội, trái tim anh đã chệch đi một nhịp. Giây phút đó, anh
+                        biết mình đã thực sự "say nắng".</p>
+                </div>
+            </div>
+            <div class="timeline-item right reveal">
+                <div class="timeline-dot">💝</div>
+                <div class="timeline-content">
+                    <div class="timeline-emoji">💌</div>
+                    <h3>Tin Nhắn Đầu Tiên</h3>
+                    <p>Anh đã lấy hết can đảm để bắt chuyện với em. Và thật tuyệt vời khi em đáp lại một cách thật thân
+                        thiện và đáng yêu.</p>
+                </div>
+            </div>
+            <div class="timeline-item left reveal">
+                <div class="timeline-dot">💝</div>
+                <div class="timeline-content">
+                    <div class="timeline-emoji">👩‍❤️‍👨</div>
+                    <h3>Sự Đồng Điệu</h3>
+                    <p>Càng trò chuyện, anh càng nhận ra chúng ta hợp nhau đến nhường nào. Mỗi câu chuyện em kể đều cuốn
+                        hút anh lạ thường.
+                    </p>
+                </div>
+            </div>
+            <div class="timeline-item right reveal">
+                <div class="timeline-dot">💝</div>
+                <div class="timeline-content">
+                    <div class="timeline-emoji">💖</div>
+                    <h3>Ngay Lúc Này</h3>
+                    <p>Anh không muốn chỉ là một người bạn qua mạng nữa. Anh muốn được bước vào cuộc sống thực sự của em
+                        và chở che cho em.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 5: GALLERY OF LOVE ===== -->
+    <section id="gallery" class="section gallery-section">
+        <div class="section-header reveal">
+            <h2 class="section-title">Anh Ngại Quá</h2>
+            <p class="section-subtitle">Thôi em cứ từ từ cảm nhận nhé</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-card reveal" style="--delay: 0.1s">
+                <div class="gallery-art sunset-art">
+                    <div class="sun"></div>
+                    <div class="water"></div>
+                    <div class="couple-silhouette">
+                        <svg viewBox="0 0 200 200">
+                            <circle cx="85" cy="70" r="12" fill="#2d1b36" />
+                            <path d="M75 82 Q85 130 75 160" stroke="#2d1b36" stroke-width="4" fill="none" />
+                            <path d="M75 95 Q60 110 55 105" stroke="#2d1b36" stroke-width="3" fill="none" />
+                            <circle cx="115" cy="65" r="11" fill="#2d1b36" />
+                            <path d="M108 77 Q115 125 108 160" stroke="#2d1b36" stroke-width="3.5" fill="none" />
+                            <path d="M108 90 Q125 105 130 100" stroke="#2d1b36" stroke-width="2.5" fill="none" />
+                            <path d="M87 95 Q100 85 108 90" stroke="#2d1b36" stroke-width="2.5" fill="none" />
+                        </svg>
+                    </div>
+                    <div class="birds">
+                        <span>🕊️</span><span>🕊️</span><span>🕊️</span>
+                    </div>
+                </div>
+                <p class="gallery-caption">Mong một ngày được cùng em ngắm hoàng hôn</p>
+            </div>
+            <div class="gallery-card reveal" style="--delay: 0.2s">
+                <div class="gallery-art garden-art">
+                    <div class="garden-flowers">
+                        <div class="flower f1">🌷</div>
+                        <div class="flower f2">🌸</div>
+                        <div class="flower f3">🌺</div>
+                        <div class="flower f4">🌻</div>
+                        <div class="flower f5">🌼</div>
+                        <div class="flower f6">💐</div>
+                        <div class="flower f7">🌷</div>
+                        <div class="flower f8">🌸</div>
+                        <div class="flower f9">🌺</div>
+                    </div>
+                    <div class="butterfly">🦋</div>
+                    <div class="butterfly b2">🦋</div>
+                </div>
+                <p class="gallery-caption">Cùng dạo bước và nắm chặt tay em</p>
+            </div>
+            <div class="gallery-card reveal" style="--delay: 0.3s">
+                <div class="gallery-art night-art">
+                    <div class="moon">🌙</div>
+                    <div class="stars-field">
+                        <span class="star" style="top:15%;left:20%">⭐</span>
+                        <span class="star" style="top:25%;left:70%">✨</span>
+                        <span class="star" style="top:10%;left:50%">⭐</span>
+                        <span class="star" style="top:35%;left:35%">✨</span>
+                        <span class="star" style="top:20%;left:85%">⭐</span>
+                        <span class="star" style="top:45%;left:15%">✨</span>
+                        <span class="star" style="top:50%;left:60%">⭐</span>
+                        <span class="star" style="top:30%;left:90%">✨</span>
+                    </div>
+                    <div class="couple-bench">
+                        <svg viewBox="0 0 200 80" width="120">
+                            <rect x="40" y="50" width="120" height="5" rx="2" fill="#5a3e2b" />
+                            <rect x="50" y="55" width="5" height="25" fill="#5a3e2b" />
+                            <rect x="145" y="55" width="5" height="25" fill="#5a3e2b" />
+                            <circle cx="80" cy="35" r="8" fill="#2d1b36" />
+                            <path d="M73 43 Q80 65 73 75" stroke="#2d1b36" stroke-width="3" fill="none" />
+                            <circle cx="115" cy="33" r="7" fill="#2d1b36" />
+                            <path d="M109 40 Q115 60 109 75" stroke="#2d1b36" stroke-width="2.5" fill="none" />
+                            <path d="M88 45 Q97 40 109 43" stroke="#2d1b36" stroke-width="2" fill="none" />
+                        </svg>
+                    </div>
+                </div>
+                <p class="gallery-caption">Kể em nghe những câu chuyện dưới trời sao</p>
+            </div>
+            <div class="gallery-card reveal" style="--delay: 0.4s">
+                <div class="gallery-art heart-art">
+                    <div class="infinite-hearts">
+                        <div class="orbit-heart oh1">❤️</div>
+                        <div class="orbit-heart oh2">💕</div>
+                        <div class="orbit-heart oh3">💗</div>
+                        <div class="orbit-heart oh4">💖</div>
+                        <div class="orbit-heart oh5">💝</div>
+                        <div class="center-heart">💘</div>
+                    </div>
+                </div>
+                <p class="gallery-caption">Và chính thức được gọi em là người yêu</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 6: PROMISE ===== -->
+    <section id="promise" class="section promise-section">
+        <div class="promise-container reveal">
+            <div class="promise-glow"></div>
+            <div class="promise-ring">
+                <svg viewBox="0 0 200 200" width="150" height="150">
+                    <defs>
+                        <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#ffd700" />
+                            <stop offset="50%" style="stop-color:#ffecb3" />
+                            <stop offset="100%" style="stop-color:#ffd700" />
+                        </linearGradient>
+                        <filter id="ringGlow">
+                            <feGaussianBlur stdDeviation="4" result="coloredBlur" />
+                            <feMerge>
+                                <feMergeNode in="coloredBlur" />
+                                <feMergeNode in="SourceGraphic" />
+                            </feMerge>
+                        </filter>
+                    </defs>
+                    <circle cx="100" cy="100" r="60" fill="none" stroke="url(#ringGrad)" stroke-width="8"
+                        filter="url(#ringGlow)" />
+                    <circle cx="100" cy="40" r="8" fill="#ffd700" filter="url(#ringGlow)" />
+                    <path d="M95 32 L100 22 L105 32" fill="#ffd700" />
+                </svg>
+            </div>
+            <h2 class="promise-title">Những Lời Anh Muốn Nói</h2>
+            <div class="promise-text">
+                <p class="promise-line reveal" style="--delay: 0.2s">
+                    <span class="promise-emoji">🤞</span>
+                    Anh không hứa những điều xa xôi, anh chỉ hứa sẽ luôn chân thành với em.
+                </p>
+                <p class="promise-line reveal" style="--delay: 0.4s">
+                    <span class="promise-emoji">🌻</span>
+                    Anh muốn được là người mang lại niềm vui cho em mỗi ngày.
+                </p>
+                <p class="promise-line reveal" style="--delay: 0.6s">
+                    <span class="promise-emoji">👫</span>
+                    Anh muốn biến những cuộc trò chuyện qua mạng thành những buổi hẹn hò thực sự.
+                </p>
+                <p class="promise-line reveal" style="--delay: 0.8s">
+                    <span class="promise-emoji">🔐</span>
+                    Anh sẽ trân trọng cơ hội này để được quan tâm và hiểu em nhiều hơn.
+                </p>
+                <p class="promise-line reveal" style="--delay: 1.0s">
+                    <span class="promise-emoji">❤️‍🔥</span>
+                    Dù mới quen, nhưng tình cảm anh dành cho em là thật.
+                </p>
+            </div>
+            <div class="final-message reveal" style="--delay: 1.2s">
+                <p class="final-text">
+                    "Huyền Trang à...<br>
+                    Thời gian này cho anh được phép bên em được không?<br>
+                    Cho anh cơ hội được chở che cho em."
+                </p>
+                <div class="final-heart-beat">
+                    <span>❤️</span>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Confetti -->
+        <div class="confetti-container" id="confettiContainer"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="love-footer">
+        <p>Ân tình của anh được tạo bằng tất cả ❤️ tình yêu</p>
+        <p class="footer-sub">Dành riêng cho Huyền Trang</p>
+    </footer>
+
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
