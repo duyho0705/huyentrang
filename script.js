@@ -194,22 +194,28 @@ window.ytPlayer = null;
 let hasInteracted = false;
 
 window.onYouTubeIframeAPIReady = function () {
+    // Determine the origin safely for file:// protocol
+    const currentOrigin = window.location.protocol === 'file:' ? '*' : window.location.origin;
+    
     window.ytPlayer = new YT.Player('youtube-player', {
         height: '10',
         width: '10',
-        videoId: 'ptSwuFTEYAo',
+        videoId: 'QHDkHZPHzC0',
+        host: 'https://www.youtube.com',
         playerVars: {
             'autoplay': 1,
             'loop': 1,
-            'playlist': 'ptSwuFTEYAo', // Required for loop
+            'playlist': 'QHDkHZPHzC0',
             'controls': 0,
             'showinfo': 0,
             'autohide': 1,
             'modestbranding': 1,
+            'origin': currentOrigin
         },
         events: {
             'onReady': onPlayerReady,
-            'onStateChange': onPlayerStateChange
+            'onStateChange': onPlayerStateChange,
+            'onError': function(e) { console.error('YouTube Player Error:', e.data); }
         }
     });
 };
